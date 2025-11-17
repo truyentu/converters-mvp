@@ -1,0 +1,6 @@
+<svg width="512" height="512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Full background for maskable icon -->
+  <rect width="512" height="512" fill="#2196f3"/>
+  <!-- Safe zone: 80% = 409x409 centered -->
+  <text x="256" y="290" font-family="Arial, sans-serif" font-size="140" font-weight="bold" fill="white" text-anchor="middle">DXF</text>
+</svg>

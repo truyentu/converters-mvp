@@ -1,0 +1,119 @@
+.update-notification {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  max-width: 400px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  padding: 20px;
+  z-index: 1000;
+  animation: slideDown 0.3s ease-out;
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-100px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.update-notification-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.update-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: center;
+}
+
+.update-icon.success {
+  background: #4caf50;
+  color: white;
+}
+
+.update-icon.warning {
+  background: #ff9800;
+  color: white;
+}
+
+.update-text {
+  text-align: center;
+}
+
+.update-text h4 {
+  margin: 0 0 8px 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.update-text p {
+  margin: 0;
+  font-size: 14px;
+  color: #666;
+}
+
+.update-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.reload-button {
+  flex: 1;
+  background: #2196f3;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+.reload-button:hover {
+  background: #1976d2;
+}
+
+.later-button,
+.close-button {
+  flex: 1;
+  background: transparent;
+  color: #666;
+  border: 1px solid #ddd;
+  padding: 12px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+
+.later-button:hover,
+.close-button:hover {
+  background: #f5f5f5;
+  border-color: #ccc;
+}
+
+@media (max-width: 768px) {
+  .update-notification {
+    top: 10px;
+    right: 10px;
+    left: 10px;
+    max-width: none;
+  }
+
+  .update-actions {
+    flex-direction: column;
+  }
+}
